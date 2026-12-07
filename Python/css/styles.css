@@ -1,4 +1,4 @@
-* {
+﻿* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -268,7 +268,7 @@ button:disabled {
   font-weight: bold;
 }
 
-/* ESTILOS PARA IMPRESIÓN / PDF */
+/* ESTILOS PARA IMPRESIÃ“N / PDF */
 @media print {
   @page {
     size: A4;
@@ -405,3 +405,22 @@ button:disabled {
     padding: 40px 20px;
   }
 }
+
+/* PDF/Print: portada con el degradado propio del curso */
+@media print {
+    .slide.printing:first-of-type,
+    .slide.printing:first-child,
+    .slide.active:first-of-type,
+    .slide.printing:nth-of-type(1) {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    /* Conservar colores internos de los PDF */
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+}
+
