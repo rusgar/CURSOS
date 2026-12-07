@@ -1,4 +1,4 @@
-﻿* {
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -449,3 +449,15 @@ button:disabled {
     }
 }
 
+
+/* PDF: texto legible sobre el degradado de portada */
+@media print {
+  .slide.printing:first-of-type h1,
+  .slide.printing:first-of-type h2,
+  .slide.printing:first-of-type h3,
+  .slide.printing:first-of-type p,
+  .slide.printing:first-of-type li {
+    color: #ffffff !important;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+  }
+}

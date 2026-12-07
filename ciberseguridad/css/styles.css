@@ -1,4 +1,4 @@
-﻿* {
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -6,7 +6,7 @@
 
 body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+  background: linear-gradient(135deg, #f00707 0%, #272010 100%);
   min-height: 100vh;
   display: flex;
   justify-content: center;
@@ -387,7 +387,7 @@ h3 {
     .slide.printing:first-child,
     .slide.active:first-of-type,
     .slide.printing:nth-of-type(1) {
-        background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%) !important;
+        background: linear-gradient(135deg, #f00707 0%, #272010 100%) !important;
         -webkit-print-color-adjust: exact !important;
         print-color-adjust: exact !important;
     }
@@ -399,3 +399,15 @@ h3 {
     }
 }
 
+
+/* PDF: texto legible sobre el degradado de portada */
+@media print {
+  .slide.printing:first-of-type h1,
+  .slide.printing:first-of-type h2,
+  .slide.printing:first-of-type h3,
+  .slide.printing:first-of-type p,
+  .slide.printing:first-of-type li {
+    color: #ffffff !important;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+  }
+}

@@ -1,4 +1,4 @@
-﻿* {
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -6,7 +6,7 @@
 
 body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -306,7 +306,7 @@ button:disabled {
     .slide.printing:first-child,
     .slide.active:first-of-type,
     .slide.printing:nth-of-type(1) {
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%) !important;
         -webkit-print-color-adjust: exact !important;
         print-color-adjust: exact !important;
     }
