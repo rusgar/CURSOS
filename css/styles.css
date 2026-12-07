@@ -163,6 +163,8 @@ li:nth-child(3) .course-image { background-image: url('../images/BBDD.png'); }
 li:nth-child(4) .course-image { background-image: url('../images/Python_Avanzado.png'); }
 li:nth-child(5) .course-image { background-image: url('../images/JAVA.png'); }
 li:nth-child(6) .course-image { background-image: url('../images/ciberseguridad.png'); }
+li:nth-child(7) .course-image { background-image: url('../images/ELE0017PO.png'); }
+li:nth-child(8) .course-image { background-image: url('../images/ELE0018PO.jpg'); }
 
 /* Gradientes diferentes para el figcaption de cada curso */
 li:nth-child(1) figcaption { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
@@ -171,6 +173,8 @@ li:nth-child(3) figcaption { background: linear-gradient(135deg, #4facfe 0%, #00
 li:nth-child(4) figcaption { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
 li:nth-child(5) figcaption { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
 li:nth-child(6) figcaption { background: linear-gradient(135deg, #f00707 0%, #272010 100%); }
+li:nth-child(7) figcaption { background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%); }
+li:nth-child(8) figcaption { background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%); }
 
 
 /* ==================== FOOTER ==================== */
